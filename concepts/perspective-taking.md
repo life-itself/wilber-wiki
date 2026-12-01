@@ -21,7 +21,7 @@ For Wilber, growing up cognitively means being able to take more perspectives. H
 | Order | What it can see (this wiki's gloss) | Cognition Wilber says it needs | How far identity reaches |
 |---|---|---|---|
 | 1st person | my view is simply how things are | preoperational | egocentric |
-| 2nd person | us as others see us: I can take another's role | concrete operational | ethnocentric (sociocentric in *Integral Psychology*) |
+| 2nd person | your view: I can see myself as you see me | concrete operational | ethnocentric (sociocentric in *Integral Psychology*) |
 | 3rd person | both of us from outside, as an impartial observer would | formal operational | worldcentric |
 | 4th person | that the impartial observer also stands somewhere, in a culture and a history | early vision-logic | beginning Kosmocentric |
 | 5th person | how perspectives themselves are built, this one included | mature vision-logic | mature Kosmocentric |

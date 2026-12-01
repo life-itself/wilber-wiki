@@ -21,4 +21,4 @@ Files: `source.svg`, `page.html`, and the generated `index.html`, `perspective-t
 ## Wilber's and ours
 
 - **Wilber's:** the orders, stages and reach.
-- **Ours (◇):** the nesting metaphor and the one-line glosses. The glosses lean on Cook-Greuter's and O'Fallon's descriptions as much as on Wilber, who gives no gloss of his own.
+- **Ours (◇):** the nesting metaphor, the sight-lines (each order looks at the view inside it; 1st person has nothing inside to look at) and the one-line glosses. The glosses lean on Cook-Greuter's and O'Fallon's descriptions as much as on Wilber, who gives no gloss of his own.
