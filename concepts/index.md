@@ -25,6 +25,7 @@ on broader questions and topics.
 | ★ [Kosmos vs. Cosmos](kosmos-vs-cosmos.md) | matter+life+mind+spirit vs. the merely physical |
 | ★ [Flatland](flatland.md) | the reduction of the Kosmos to the cosmos |
 | ★ [Vision-Logic](vision-logic.md) | the postformal cognition beyond linear rationality |
+| ★ [Orders of Perspective: 1st- to 5th-Person](perspective-taking.md) | how many points of view you can hold, and the stage each needs |
 | ★ [The Pre/Trans Fallacy](pre-trans-fallacy.md) | confusing prerational and transrational states |
 | ★ [Ascent and Descent](ascent-and-descent.md) | wisdom's return to the One, compassion's embrace of the Many |
 | ★ [Eros and Agape](eros-and-agape.md) | the motive forces behind Ascent and Descent, and their pathologies |

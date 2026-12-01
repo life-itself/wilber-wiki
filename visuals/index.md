@@ -1065,3 +1065,111 @@ A sequel to [One thought, four windows](four-quadrants.md). Every interior has a
 > Ken Wilber, *Sex, Ecology, Spirituality* (1995), ch. 4
 
 The two reductionisms, their verdicts and their targets are Wilber's. The three grids, the arrows and the web drawing are this wiki's. More: [Flatland](../concepts/flatland.md).
+
+## Orders of perspective
+
+<!-- figure:perspective-taking -->
+<div class="wv-root wv-share" data-wv-share="perspective-taking" data-wv-link="/visuals/perspective-taking">
+<img class="wv-still" src="/assets/visuals/perspective-taking.png" width="2400" height="1600" alt="Orders of perspective: from 1st-person to 5th-person. Five nested frames, each enclosing the one before. Innermost, 1st person: my view is simply how things are. Then 2nd person: I see us as others see us. 3rd person: I step outside us both as an impartial observer. 4th person: I see that the observer stands somewhere too, in a culture and a history. Outermost, 5th person: I see how every view is built, this one included. Beside each frame, the cognition Wilber says it needs and how far identity reaches: preoperational, egocentric; concrete operational, ethnocentric; formal operational, worldcentric; early vision-logic, beginning Kosmocentric; mature vision-logic, mature Kosmocentric. Below, two sentences from Integral Spirituality chapter 5: cognitive development is an increase in the number of perspectives you can take, and in order to feel something you have to be able to see it.">
+<div id="pt-fig" data-wv-steps="5" data-step="5" data-wv-dur="1500" aria-label="Animated figure: orders of perspective from 1st to 5th person">
+  <div class="wv-controls" data-wv-controls></div>
+  <figure class="wv-figure">
+    <div class="wv-frame">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" data-og="0 0 1200 630" data-square="0 -200 1200 1200" role="img" aria-labelledby="pt-title pt-desc">
+  <title id="pt-title">Orders of perspective: from 1st-person to 5th-person</title>
+  <desc id="pt-desc">Five nested frames, each enclosing the one before. Innermost, 1st person: my view is simply how things are. Then 2nd person: I see us as others see us. 3rd person: I step outside us both as an impartial observer. 4th person: I see that the observer stands somewhere too, in a culture and a history. Outermost, 5th person: I see how every view is built, this one included. Beside each frame, the cognition Wilber says it needs and how far identity reaches: preoperational, egocentric; concrete operational, ethnocentric; formal operational, worldcentric; early vision-logic, beginning Kosmocentric; mature vision-logic, mature Kosmocentric. Below, two sentences from Integral Spirituality chapter 5: cognitive development is an increase in the number of perspectives you can take, and in order to feel something you have to be able to see it.</desc>
+  <defs>
+    <marker id="pt-m-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" class="c-ink"/></marker>
+  </defs>
+  <!-- title block -->
+  <text x="60" y="48" class="t-eyebrow">WILBER WIKI · A CONCEPT IN ONE PICTURE</text>
+  <text x="60" y="104" class="t-title">Orders of perspective</text>
+  <text x="60" y="140" class="t-sub">Each stage of growth can step back and see the one before: my view, my group's, an impartial one, and beyond.</text>
+  <text x="100" y="182" class="t-head">ORDERS OF PERSPECTIVE-TAKING</text>
+  <text x="740" y="182" class="t-head">THE COGNITION IT NEEDS · HOW FAR IT REACHES</text>
+  <line x1="74" y1="612" x2="74" y2="204" class="s-ink w-struct" marker-end="url(#pt-m-ink)"/>
+  <text transform="translate(60 408) rotate(-90)" text-anchor="middle" class="t-small t-mute" letter-spacing="1">development →</text>
+  <!-- step 0: 1st person -->
+  <rect x="212" y="500" width="376" height="72" rx="10" pathLength="1" class="nf s-level w-struct"/>
+  <g>
+    <text x="232" y="530" class="t-name-s c-level">1st person</text>
+    <text x="232" y="552" class="t-label t-soft">◇ My view is simply how things are.</text>
+    <line x1="740" y1="500" x2="1140" y2="500" class="s-faint w-hair"/>
+    <text x="740" y="530" class="t-name-s">preoperational</text>
+    <text x="740" y="552" class="t-label c-level">egocentric</text>
+  </g>
+  <!-- step 1: 2nd person -->
+  <rect x="184" y="424" width="432" height="160" rx="10" pathLength="1" class="wv-draw nf s-level w-struct" data-at="1"/>
+  <g class="wv-fade" data-at="1">
+    <text x="204" y="454" class="t-name-s c-level">2nd person</text>
+    <text x="204" y="476" class="t-label t-soft">◇ I see us as others see us: I can take another's role.</text>
+    <line x1="740" y1="424" x2="1140" y2="424" class="s-faint w-hair"/>
+    <text x="740" y="454" class="t-name-s">concrete operational</text>
+    <text x="740" y="476" class="t-label c-level">ethnocentric</text>
+  </g>
+  <!-- step 2: 3rd person -->
+  <rect x="156" y="348" width="488" height="248" rx="10" pathLength="1" class="wv-draw nf s-level w-struct" data-at="2"/>
+  <g class="wv-fade" data-at="2">
+    <text x="176" y="378" class="t-name-s c-level">3rd person</text>
+    <text x="176" y="400" class="t-label t-soft">◇ I step outside us both: an impartial observer.</text>
+    <line x1="740" y1="348" x2="1140" y2="348" class="s-faint w-hair"/>
+    <text x="740" y="378" class="t-name-s">formal operational</text>
+    <text x="740" y="400" class="t-label c-level">worldcentric</text>
+  </g>
+  <!-- step 3: 4th person -->
+  <rect x="128" y="272" width="544" height="336" rx="10" pathLength="1" class="wv-draw nf s-level w-struct" data-at="3"/>
+  <g class="wv-fade" data-at="3">
+    <text x="148" y="302" class="t-name-s c-level">4th person</text>
+    <text x="148" y="324" class="t-label t-soft">◇ I see that the observer stands somewhere too: in a culture, a history.</text>
+    <line x1="740" y1="272" x2="1140" y2="272" class="s-faint w-hair"/>
+    <text x="740" y="302" class="t-name-s">early vision-logic</text>
+    <text x="740" y="324" class="t-label c-level">beginning Kosmocentric</text>
+  </g>
+  <!-- step 4: 5th person -->
+  <rect x="100" y="196" width="600" height="424" rx="10" pathLength="1" class="wv-draw nf s-level w-struct" data-at="4"/>
+  <g class="wv-fade" data-at="4">
+    <text x="120" y="226" class="t-name-s c-level">5th person</text>
+    <text x="120" y="248" class="t-label t-soft">◇ I see how every view is built, this one included.</text>
+    <line x1="740" y1="196" x2="1140" y2="196" class="s-faint w-hair"/>
+    <text x="740" y="226" class="t-name-s">mature vision-logic</text>
+    <text x="740" y="248" class="t-label c-level">mature Kosmocentric</text>
+  </g>
+  <!-- step 5: note, passages, footer -->
+  <g class="wv-fade" data-at="5">
+    <text x="100" y="644" class="t-ours">◇ the nested frames and the one-line glosses are this wiki's; the orders, stages and reach are Wilber's (Integral Spirituality, ch. 5)</text>
+    <line x1="60" y1="664" x2="1140" y2="664" class="s-faint w-hair"/>
+    <text x="60" y="692" class="t-quote-s">“So cognitive development is defined as an increase in the number of</text>
+    <text x="60" y="712" class="t-quote-s">others with whom you can identify and an increase in the number of</text>
+    <text x="60" y="732" class="t-quote-s">perspectives you can take.”</text>
+    <text x="60" y="754" class="t-loc">Ken Wilber, <tspan font-style="italic">Integral Spirituality</tspan> (2006), ch. 5</text>
+    <text x="640" y="692" class="t-quote-s">“That is why research shows that your feelings, your art, your ethics,</text>
+    <text x="640" y="712" class="t-quote-s">and your emotions, all will follow behind the cognitive line, because</text>
+    <text x="640" y="732" class="t-quote-s">in order to feel something, you have to be able to see it.”</text>
+    <text x="640" y="754" class="t-loc">Ken Wilber, <tspan font-style="italic">Integral Spirituality</tspan> (2006), ch. 5</text>
+    <text x="60" y="778" class="t-foot">Redrawn from Wilber's description (Integral Spirituality ch. 5; Integral Psychology ch. 1, after Cook-Greuter); not a reproduction of a published figure.</text>
+    <text x="60" y="792" class="t-foot">◇ marks this wiki's own device</text>
+    <g id="pt-sig" aria-label="Seeds of Renaissance · Wilber Wiki"><image x="852" y="772" width="18" height="18" href="/assets/visuals/mark-d1745b9e.png"/><text x="876" y="786" textLength="264" lengthAdjust="spacing" class="t-mark">SEEDS OF RENAISSANCE · WILBER WIKI</text></g>
+  </g>
+</svg>
+    </div>
+    <figcaption data-wv-caption>
+      <span data-cap="0">1st person. Preoperational thinking: my view is simply how things are. Egocentric.</span>
+      <span data-cap="1">2nd person. Concrete operational thinking can take the role of another: I see us as others see us. Identity widens to the group. Ethnocentric.</span>
+      <span data-cap="2">3rd person. Formal operational thinking steps outside both of us, to an impartial view: science, universal fairness. Worldcentric.</span>
+      <span data-cap="3">4th person. Early vision-logic sees that the impartial observer also stands somewhere, in a culture and a history. Beginning Kosmocentric.</span>
+      <span data-cap="4">5th person. Mature vision-logic sees how perspectives themselves are built, including its own. Mature Kosmocentric.</span>
+      <span data-cap="5">The settled frame, with Wilber's own sentences. This is the shareable image.</span>
+    </figcaption>
+  </figure>
+</div>
+<div class="wv-controls wv-actions" data-wv-actions></div>
+</div>
+<!-- /figure:perspective-taking -->
+
+How many points of view can you hold at once? Wilber, following Susanne Cook-Greuter, counts them. A small child has only a **1st-person** view. Then comes the **2nd person**, seeing us as others see us. The **3rd person** steps outside both of us. The **4th** sees that this "impartial" observer stands somewhere too. The **5th** sees how every perspective is built. Each order holds the previous one as something it can look at:
+
+> "So cognitive development is defined as an increase in the number of others with whom you can identify and an increase in the number of perspectives you can take."
+>
+> Ken Wilber, *Integral Spirituality* (2006), ch. 5
+
+The orders, the stage each needs and how far each reaches (egocentric to Kosmocentric) are Wilber's. The nested frames and the one-line glosses are this wiki's. More, including Mead, Piaget, Selman, Kegan, Cook-Greuter and O'Fallon: [Orders of Perspective](../concepts/perspective-taking.md).

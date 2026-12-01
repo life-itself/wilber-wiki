@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orders of perspective</title>
+<meta name="description" content="Ken Wilber, after Susanne Cook-Greuter: each stage of cognition adds an order of perspective, from 1st-person (egocentric) to 5th-person (mature Kosmocentric). Integral Spirituality ch. 5.">
+<meta property="og:image" content="perspective-taking-og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../design-language/visuals.css">
+<script defer src="../design-language/wv-motion.js"></script>
+<style>
+:root { --page-bg: #f8f6f1; --page-ink: #1c1917; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page-bg); color: var(--page-ink); font-size: 16px; line-height: 1.55; }
+.wrap { max-width: 68rem; margin: 0 auto; padding: 0 16px; }
+header { padding: 2rem 0 1rem; display: flex; flex-wrap: wrap; gap: 0.6rem 1.5rem; align-items: baseline; justify-content: space-between; }
+.eyebrow { font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--wv-muted); font-weight: 600; }
+header h1 { font-family: var(--wv-serif); font-weight: 600; font-size: clamp(1.6rem, 4vw, 2.3rem); margin: 0.2rem 0 0; line-height: 1.1; }
+header nav a { color: var(--wv-accent); font-size: 0.9rem; margin-left: 1rem; }
+.lede { color: var(--wv-ink-soft); max-width: 46rem; margin: 0.4rem 0 1.2rem; font-size: 1.05rem; }
+html:not(.wv-js) [data-wv-caption] [data-cap]:not([data-cap="5"]) { display: none; }
+[data-wv-caption] { min-height: 2.6em; font-size: 0.95rem; color: var(--wv-ink-soft); margin: 0.6rem 0 0; }
+.passages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; margin-top: 1.6rem; }
+@media (max-width: 760px) { .passages { grid-template-columns: minmax(0, 1fr); } }
+.passage { background: var(--wv-surface); border: 1px solid var(--wv-line); border-radius: 12px; padding: 1.1rem 1.2rem; }
+.passage h2 { font-family: var(--wv-serif); font-weight: 600; font-size: 1.15rem; margin: 0 0 0.2rem; }
+.passage .when { font-size: 0.76rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--wv-muted); font-weight: 600; }
+.passage p { color: var(--wv-ink-soft); font-size: 0.95rem; }
+section { padding: 1.6rem 0 0.2rem; max-width: 46rem; }
+section h2 { font-family: var(--wv-serif); font-weight: 600; font-size: 1.3rem; margin: 0 0 0.5rem; }
+section p, section li { color: var(--wv-ink-soft); }
+section a { color: var(--wv-accent); }
+code { font-family: var(--wv-mono); font-size: 0.85em; background: var(--wv-neutral-fill); padding: 0.05em 0.35em; border-radius: 4px; }
+table.alt { border-collapse: collapse; font-size: 0.86rem; width: 100%; max-width: 40rem; margin: 0.6rem 0; }
+table.alt th, table.alt td { border: 1px solid var(--wv-line); padding: 0.35rem 0.5rem; text-align: left; }
+table.alt th { background: var(--wv-neutral-fill); font-weight: 600; }
+.outputs { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.9rem; margin: 0.8rem 0; }
+.outputs a { display: block; border: 1px solid var(--wv-line); border-radius: 10px; padding: 0.6rem; background: var(--wv-surface); color: var(--wv-ink); text-decoration: none; font-size: 0.85rem; }
+.outputs img { display: block; width: 100%; height: auto; border-radius: 6px; margin-bottom: 0.4rem; }
+footer { padding: 2rem 0 3rem; font-size: 0.8rem; color: var(--wv-muted); border-top: 1px solid var(--wv-line); margin-top: 2rem; }
+</style>
+</head>
+<body class="wv-root">
+<div class="wrap">
+
+<header>
+  <div>
+    <div class="eyebrow">wilber.wiki · visual series · a concept in one picture</div>
+    <h1>Orders of perspective</h1>
+  </div>
+  <nav><a href="../design-language/index.html">design language</a></nav>
+</header>
+<p class="lede">Wilber, following Susanne Cook-Greuter, treats cognitive growth as a growth in how many perspectives you can take. Each new order can step back and see the previous one. Press play: the frames open outwards one order at a time. Step 5 is the shareable picture.</p>
+
+<div id="pt-fig" data-wv-steps="5" data-step="5" data-wv-dur="1500" aria-label="Animated figure: orders of perspective from 1st to 5th person">
+  <div class="wv-controls" data-wv-controls></div>
+  <figure class="wv-figure">
+    <div class="wv-frame">
+<!-- @svg -->
+    </div>
+    <figcaption data-wv-caption>
+      <span data-cap="0">1st person. Preoperational thinking: my view is simply how things are. Egocentric.</span>
+      <span data-cap="1">2nd person. Concrete operational thinking can take the role of another: I see us as others see us. Identity widens to the group. Ethnocentric.</span>
+      <span data-cap="2">3rd person. Formal operational thinking steps outside both of us, to an impartial view: science, universal fairness. Worldcentric.</span>
+      <span data-cap="3">4th person. Early vision-logic sees that the impartial observer also stands somewhere, in a culture and a history. Beginning Kosmocentric.</span>
+      <span data-cap="4">5th person. Mature vision-logic sees how perspectives themselves are built, including its own. Mature Kosmocentric.</span>
+      <span data-cap="5">The settled frame, with Wilber's own sentences. This is the shareable image.</span>
+    </figcaption>
+  </figure>
+</div>
+
+<section id="outputs">
+  <h2>Static outputs</h2>
+  <p>Generated from <code>source.svg</code> by <code>../design-language/export.py</code>.</p>
+  <div class="outputs">
+    <a href="perspective-taking.png"><img src="perspective-taking.png" alt="" loading="lazy">perspective-taking.png · 2400 × 1600</a>
+    <a href="perspective-taking-og.png"><img src="perspective-taking-og.png" alt="" loading="lazy">perspective-taking-og.png · 1200 × 630</a>
+    <a href="perspective-taking-square.png"><img src="perspective-taking-square.png" alt="" loading="lazy">perspective-taking-square.png · 1080 × 1080</a>
+    <a href="perspective-taking.svg">perspective-taking.svg · standalone vector</a>
+  </div>
+</section>
+
+<section id="faith">
+  <h2>What is Wilber's and what is ours</h2>
+  <ul>
+    <li><strong>His:</strong> the five orders, the cognitive stage each needs and the reach of identity at each (<em>Integral Spirituality</em> ch. 5, full text line 1482); the two quoted sentences (lines 1480 and 1482). He credits the scheme to Cook-Greuter (<em>Integral Psychology</em> ch. 1, lines 577–579).</li>
+    <li><span class="wv-ours">Ours:</span> drawing each order as a frame enclosing the last; the one-line glosses ("I see you seeing me" and so on), which condense Cook-Greuter's and O'Fallon's descriptions as much as Wilber's.</li>
+    <li><strong>Not shown on purpose:</strong> the 6th-person perspective that Wilber's Appendix II list gives for indigo (line 3050), and the grammatical 1st/2nd/3rd person of the Big Three, which is a different idea.</li>
+  </ul>
+</section>
+
+<footer>Review copy in <code>docs/plans/visual-brainstorm/</code>; the site version is on <code>/visuals</code>. <code>index.html</code> is generated, edit <code>page.html</code> and <code>source.svg</code>.</footer>
+
+</div>
+</body>
+</html>

@@ -82,3 +82,4 @@ capacity he assigns the job of healing what rationality's differentiation of the
 - [[postmodernism]] — the movement Wilber credits to early vision-logic, and criticizes for stalling there
 - [[pre-trans-fallacy]] — the developmental-sequence confusion vision-logic's map is meant to prevent
 - [[flatland]] — the worldview vision-logic is Wilber's antidote to
+- [[perspective-taking|Orders of Perspective]] — the 1st- to 5th-person ladder; vision-logic is where the 4th and 5th appear

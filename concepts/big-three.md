@@ -114,3 +114,4 @@ stages.
   draws on
 - [[cook-greuter|Susanne Cook-Greuter]] — the perspective-taking research behind the
   "1-2-3" formula itself
+- [[perspective-taking|Orders of Perspective]] — a different use of "1st/2nd/3rd person": how many views one person can hold, not the kinds of view

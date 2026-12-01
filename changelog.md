@@ -3,6 +3,12 @@ title: Changelog
 description: What has changed on Wilber Wiki, newest first.
 ---
 
+## 2026-12-01 — Orders of perspective: 1st- to 5th-person
+
+A new concept page and figure explain Wilber's ladder of perspective-taking: each stage of growth can take one more perspective, from egocentric 1st-person up to 4th- and 5th-person at vision-logic. The page sets it beside Mead, Piaget, Selman, Kegan, Cook-Greuter and O'Fallon's STAGES. Read [Orders of Perspective](concepts/perspective-taking.md) or see the figure on [Visuals](visuals/index.md).
+
+![Orders of perspective](assets/visuals/perspective-taking-og.png)
+
 ## 2026-10-26 — Two ways to flatten the Kosmos, and a link for every figure
 
 A sixth figure shows Wilber's distinction between gross reductionism (everything to atoms) and subtle reductionism (every interior collapsed into the exterior system), the move he blames for "flatland". It's on [Visuals](visuals/index.md) and heads the [Flatland](concepts/flatland.md) page. Every figure now also has its own page and a Copy link button, so a shared link previews that figure.

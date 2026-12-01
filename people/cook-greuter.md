@@ -51,3 +51,4 @@ rather than merely applying it.
 - [[chart-4-self-related-stages|Chart 4: Self-Related Stages]] — her
   perspective/self-sense/characteristics table, the most detailed single-researcher
   table on that chart
+- [[perspective-taking|Orders of Perspective]] — the full 1st- to 5th-person ladder, with her own stage names
